@@ -3,7 +3,7 @@
 
 # Hi there! 👋 <br/>
 
-Generative AI Engineer with 2+ years of experience in Machine Learning, computer Vision, and Robotics with Computer Engineering background. Skilled in fine-tuning LLMs, developing RAG systems, and prompt engineering. Proficient in Python, vector databases, TensorFlow, and PyTorch. Seeking a research and development role to contribute to cutting-edge projects, collaborate with diverse teams, and advance Generative AI technologies for innovative real-world solutions..<br/>
+I'm AI Engineer specializing in Generative AI and Agentic AI, with 3+ years of hands-on GenAI experience and 6+ years across Machine Learning, Computer Vision, and Robotics. Experienced in building LLM-powered applications, RAG systems, and intelligent AI agents using Python, LangGraph, and n8n. Skilled in LLM fine-tuning, prompt engineering, and integrating AI solutions with Telegram, WhatsApp, and SaaS platforms. Passionate about building practical, scalable AI products..<br/>
 
 ## 📣  Connect with me!
 
